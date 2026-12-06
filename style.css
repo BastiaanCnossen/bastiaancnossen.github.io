@@ -173,7 +173,7 @@ h1 {
 h2 { font-size: 1.32rem; font-weight: 600; margin: 3rem 0 1rem; letter-spacing: -0.005em; }
 h3 { font-size: 1.08rem; font-weight: 600; margin: 0 0 0.25rem; }
 p { margin: 0 0 1.1rem; }
-.lede { font-size: 1.1rem; }
+.lede { font-size: 1.1em; }
 .note { color: var(--muted); font-size: 0.95rem; font-style: italic; }
 
 .plainlist { padding-left: 1.1rem; margin: 0 0 1.1rem; }
@@ -333,3 +333,10 @@ ol.papers li::before {
 .essay-section > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 6px; }
 .essay h3 { margin-top: 2.2rem; }
 .essay .question { color: var(--muted); font-style: italic; margin-top: 0; }
+
+/* Essay subpages (ai-safety/) */
+.backlink { font-size: 0.95rem; margin: 0 0 0.4rem; }
+.backlink a { text-decoration: none; color: var(--muted); }
+.backlink a:hover { color: var(--ink); }
+.essay blockquote { margin: 1.4rem 0; padding: 0.1rem 0 0.1rem 1.1rem; border-left: 2px solid var(--accent); }
+.essay blockquote p { margin: 0; }
