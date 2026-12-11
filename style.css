@@ -139,6 +139,10 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
   display: flex; flex-direction: column; gap: 2.25rem;
   border-right: 1px solid var(--rule);
 }
+.rail .portrait {
+  display: block; width: 8.5rem; height: auto; border-radius: 4px;
+  margin-bottom: -1.1rem;
+}
 .rail .who { display: flex; flex-direction: column; gap: 0.15rem; }
 .rail .name {
   font-size: 1.45rem; font-weight: 600; line-height: 1.15;
@@ -310,6 +314,7 @@ ol.papers li::before {
     padding: 2.5rem 1.5rem 1.5rem; gap: 1.4rem;
   }
   .rail .contact { margin-top: 0; }
+  .rail .portrait { width: 6.5rem; margin-bottom: 0; }
   .rail nav ul { flex-direction: row; flex-wrap: wrap; gap: 0.15rem 1.1rem; }
   main { padding: 2.25rem 1.5rem 3rem; max-width: none; }
   h1 { font-size: 1.8rem; }
