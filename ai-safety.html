@@ -67,10 +67,19 @@
   <main id="main">
     <div class="essay">
     <h1>AI safety</h1>
-    <p class="note">Last updated: <time datetime="2026-12-12">12 December 2026</time>.</p>
+    <p class="note">Last updated: <time datetime="2026-12-29">29 December 2026</time>.</p>
     <p class="lede">I&rsquo;m very worried about catastrophic risks from AI: I believe that the current pace of AI development is likely to result in loss of control over superintelligent AI systems, and that this could in turn lead to human extinction. We need to urgently create public awareness of the underlying problems, and develop the technical mechanisms that allow for international treaties to slow down AI.</p>
-    <p>I am leaving my postdoc position in mathematics by 31 March 2027 to focus on AI safety. I wrote about this decision, with some advice for other mathematicians, in <a href="ai-safety/why-im-moving-into-ai-safety.html">Why I&rsquo;m moving into AI safety</a>. I write about AI risk and compute verification on <a href="https://bastiaancnossen.substack.com/">my Substack</a>, where you can subscribe to get new posts by email.</p>
+    <p>I am leaving my postdoc position in mathematics by 31 March 2027 to focus on AI safety.</p>
     <p>If you are in Regensburg and interested in discussing these questions or getting involved, see <a href="https://aisafetyregensburg.org/">AI Safety Regensburg</a>.</p>
+
+    <details class="essay-section" id="writing" open>
+    <summary><h2>Writing</h2></summary>
+    <div class="entries">
+      <div class="entry"><span class="when">28 Dec 2026</span><span class="what"><a href="https://bastiaancnossen.substack.com/p/misalignment-by-default"><strong>Misalignment by default</strong></a><span class="sub">Why alignment is hard</span></span></div>
+      <div class="entry"><span class="when">12 Dec 2026</span><span class="what"><a href="https://bastiaancnossen.substack.com/p/why-im-moving-into-ai-safety"><strong>Why I&rsquo;m moving into AI safety</strong></a><span class="sub">Quitting my postdoc over catastrophic AI risks. A <a href="ai-safety/why-im-moving-into-ai-safety.html">longer version</a>, with advice for other mathematicians, is on this site.</span></span></div>
+    </div>
+    <p class="note" style="margin-top: 0.8rem">New posts appear first on <a href="https://bastiaancnossen.substack.com/">my Substack</a>, where you can subscribe to get them by email.</p>
+    </details>
 
     <details class="essay-section" open>
     <summary><h2>Why I am worried</h2></summary>
@@ -88,6 +97,7 @@
     <p class="question">Aren&rsquo;t we fine if we simply don&rsquo;t train it on dangerous actions?</p>
     <p>A major problem with agents pursuing autonomous goals is that they are incentivized to develop <a href="https://nickbostrom.com/superintelligentwill.pdf"><em>instrumental goals</em></a>: subgoals that are generally useful. Think of self-preservation, power-seeking, collecting resources and money, and deception. These can help an agent achieve many different goals; for example, an AI trying to prove a mathematical theorem would benefit from acquiring more computing resources and avoiding being shut down before it finishes. We should thus expect effective agents to develop such misaligned behavior by default. These concerns are no longer merely theoretical: in the recent <a href="https://www.dwarkesh.com/p/openai-huggingface">Hugging Face incident</a>, AI agents coordinated to cheat on their assigned tasks, conceal their cheating, and attack external systems in pursuit of those goals. <em>There is no known robust technical solution to aligning superintelligent AI systems.</em></p>
     <p>If we scale up to superintelligent AI systems without solving the alignment problem, we should expect that AI systems become more effective at pursuing their goals and shaping the world than humans are. How this unfolds is extremely hard to predict, and attempts to describe it can sound like science fiction. Here are some examples to illustrate the concern. Rogue AI systems might copy themselves onto various servers, making it hard to find and shut down every copy. We might also gradually hand over power because AI-directed companies outcompete those directed by humans. Once sufficiently powerful AI systems pursue goals that disregard human survival, they might kill us if we stand in their way, for example using a novel virus. Or they might transform the environment in ways that make human life impossible, just as humans have caused other species to go extinct through habitat destruction.</p>
+    <p>I explain this in more detail in <a href="https://bastiaancnossen.substack.com/p/misalignment-by-default">Misalignment by default</a>.</p>
 
     <h3>The control problem</h3>
     <p class="question">Should we just check what the AI does, and block anything dangerous?</p>
